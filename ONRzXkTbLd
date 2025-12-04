@@ -1,0 +1,12 @@
+import random
+
+def generate_random_code():
+    code = ''
+    characters = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890!@#$%^&*'
+
+    for i in range(20):
+        code += random.choice(characters)
+
+    return code
+
+print(generate_random_code())
